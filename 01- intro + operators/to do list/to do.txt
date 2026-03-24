@@ -1,0 +1,6 @@
+00 assigment
+0 statement and expression 
+1 Sequence points (Unsequenced expressions | Sequenced expressions)
+2 undefined behavior 
+3 errors & warning types 
+
